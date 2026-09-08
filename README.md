@@ -3,14 +3,13 @@ Absolutely. Since your project is now at **IEEE conference publication level**, 
 
 Below is a complete README structure suitable for an IEEE research project.
 
----
+
 
 # 🌳 Hybrid Deforestation Detection Using Remote Sensing, Random Forest and Convolutional Neural Networks
 
 > **IEEE CONIT 2026 Accepted Research Paper**
 > *6th IEEE International Conference on Intelligent Technologies (CONIT 2026), KLE Institute of Technology, Hubballi, Karnataka*
 
----
 
 # 📖 Overview
 
@@ -30,7 +29,7 @@ The proposed framework integrates:
 
 The objective is to improve the accuracy and spatial consistency of forest loss detection while overcoming the limitations of traditional single-model approaches.
 
----
+
 
 # 🌍 Motivation
 
