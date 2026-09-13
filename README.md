@@ -207,8 +207,6 @@ Advantages
 * Robust with limited training samples
 * Fast training
 
----
-
 ## Convolutional Neural Network
 
 Purpose
@@ -276,7 +274,7 @@ The framework produces
 * NDVI Time-Series Graph
 * Forest loss area estimation
 
----
+
 
 # 📈 Evaluation
 
@@ -287,7 +285,6 @@ Performance is evaluated using
 * Comparative Visualization
 * Area Estimation
 
----
 
 # 🌱 Novel Contributions
 
